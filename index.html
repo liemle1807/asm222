@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Trang Chủ</title>
+  <style>
+    body { margin:0; font-family: Arial,sans-serif; background:#f0f2f5; color:#333; }
+    header { background:#0d6efd; color:white; padding:15px 50px; display:flex; justify-content:space-between; align-items:center; }
+    header .logo img { height:50px; }
+    nav a { color:white; margin-left:20px; text-decoration:none; font-weight:bold; }
+    nav a:hover { text-decoration:underline; }
+    .container { max-width:1200px; margin:20px auto; padding:0 20px; }
+    section { margin-bottom:40px; }
+    h2 { border-bottom:2px solid #0d6efd; padding-bottom:5px; margin-bottom:15px; }
+    .skills span { display:inline-block; background:#0d6efd; color:white; padding:5px 10px; border-radius:5px; margin:5px; font-size:14px; }
+    footer { background:#333; color:white; padding:20px 50px; display:flex; justify-content:space-between; flex-wrap:wrap; }
+    footer a { color:#0d6efd; text-decoration:none; margin-right:15px; }
+    footer a:hover { text-decoration:underline; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><img src="logo.jpg" alt="Logo"></div>
+  <nav>
+    <a href="index.html">Trang Chủ</a>
+    <a href="thong-tin-chi-tiet.html">Thông Tin</a>
+    <a href="ky-nang.html">Kỹ Năng</a>
+    <a href="bai-viet.html">Bài Viết</a>
+    <a href="lien-he.html">Liên Hệ</a>
+  </nav>
+</header>
+
+<div class="container">
+  <section id="personal-info">
+    <h2>Thông Tin Cá Nhân</h2>
+    <div style="display:flex; align-items:center; gap:20px;">
+      <img src="logo.jpg" alt="Ảnh đại diện" style="width:120px; border-radius:10px;">
+      <div>
+        <p>Xin chào, tôi là <strong>Lê Tấn Liêm</strong>, sinh viên ngành Công Nghệ Thông Tin tại FPT Polytechnic.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Học Vấn</h2>
+    <p>FPT Polytechnic - Ngành Công Nghệ Thông Tin, năm 2023 - nay.</p>
+  </section>
+
+  <section id="experience">
+    <h2>Kinh Nghiệm Làm Việc</h2>
+    <p>Đang thực tập phát triển web tại dự án cá nhân và các dự án học tập tại trường.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Kỹ Năng</h2>
+    <div class="skills">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>Teamwork</span>
+      <span>Communication</span>
+    </div>
+  </section>
+
+  <section id="blog">
+    <h2>Bài Viết Nổi Bật</h2>
+    <ul>
+      <li><a href="https://itviec.com/blog/lo-trinh-hoc-vuejs/" target="_blank">Hướng dẫn Vue cơ bản</a></li>
+      <li><a href="https://viblo.asia/p/9-meo-va-thu-thuat-css-tuyet-voi-ma-ban-nen-biet-naQZRDWm5vx" target="_blank">Mẹo CSS nhanh và đẹp</a></li>
+      <li><a href="https://itviec.com/blog/bai-tap-javascript-co-ban/" target="_blank">JavaScript cho người mới</a></li>
+    </ul>
+  </section>
+</div>
+
+<footer>
+  <div>&copy; 2025 Lê Tấn Liêm</div>
+  <div>
+    <a href="https://www.facebook.com/tliemwixin9999" target="_blank">Facebook</a>
+    <a href="https://www.tiktok.com/@wikiwiki187?is_from_webapp=1&sender_device=pc" target="_blank">TikTok</a>
+    <a href="mailto:liemtan61@gmail.com">Email</a>
+  </div>
+</footer>
+
+</body>
+</html>
